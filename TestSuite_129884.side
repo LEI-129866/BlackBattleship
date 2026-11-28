@@ -1,0 +1,103 @@
+{
+  "id": "ceb7a887-6c50-4c25-9824-7328a4aed548",
+  "version": "2.0",
+  "name": "TestSuite_129884",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "e516eb98-8f23-4466-a520-ae271bfd3f82",
+    "name": "UserStory2Test",
+    "commands": [{
+      "id": "b19ac7fa-2ec2-4305-b342-471b4edc9a50",
+      "comment": "Abri a loja virtual de avatares",
+      "command": "open",
+      "target": "/en/shop/avatars",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "522ea6a6-f5cd-4092-b012-e04e4d78e16c",
+      "comment": "Validei que o conteúdo da loja de avatares está visível",
+      "command": "assertElementPresent",
+      "target": "css=main",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "46e5bc45-1eab-4cd1-8e6a-210d531c5b30",
+    "name": "UserStory7Test",
+    "commands": [{
+      "id": "2e909b18-73db-4387-b428-293ed9434e9c",
+      "comment": "Abri a página do jogo Battleship",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "05a69360-3961-4554-ab70-e0f488a60134",
+      "comment": "Cliquei em jogar com um amigo para gerar sala privada",
+      "command": "click",
+      "target": "xpath=//button[contains(., 'friend') or contains(., 'Friend')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0834fc1c-a227-4851-b1d2-340e75e0198e",
+      "comment": "Validei que a área da sala privada carregou",
+      "command": "assertElementPresent",
+      "target": "css=main",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "8c26c46c-3f17-424a-9143-c11d3439c23c",
+    "name": "UserStory14Test",
+    "commands": [{
+      "id": "a7466b0f-61b9-4c84-a3d8-fc012c21672f",
+      "comment": "Abri a página da lista de torneios",
+      "command": "open",
+      "target": "/en/t/my-tournaments",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bf2060cd-2475-4920-a1ff-01606d729509",
+      "comment": "Validei que a lista de torneios está visível",
+      "command": "assertElementPresent",
+      "target": "css=main",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "41729104-3689-433d-9a49-f238cc06ee62",
+      "comment": "Acedi a um campeonato específico",
+      "command": "open",
+      "target": "/en/t/_Tq2lH3X2",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "5311bd67-afdd-4cae-8743-f9381408d963",
+    "name": "UserStory18Test",
+    "commands": [{
+      "id": "0be58c21-afc9-417f-ba46-3abc3802e75c",
+      "comment": "Abri a página de registo de atualizações (Changelog)",
+      "command": "open",
+      "target": "/en/changelog",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "22e72ce7-91ab-4ca2-805c-8c3b0171a40f",
+      "comment": "Validei que o conteúdo das atualizações está visível",
+      "command": "assertElementPresent",
+      "target": "css=main",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "9656224b-a6d8-4eda-adc4-296b626dc5f3",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
