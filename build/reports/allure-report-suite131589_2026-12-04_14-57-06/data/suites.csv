@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","28085","testPosicionamentoNaviosNoTabuleiro()","","2026-12-04","passed","2026-12-04","","suite131589.tests.UserStory8SelenideTest","suite131589.tests.UserStory8SelenideTest","testPosicionamentoNaviosNoTabuleiro"
+"","23360","testAcessoGestaoAmigos()","","2026-12-04","passed","2026-12-04","","suite131589.tests.UserStory12SelenideTest","suite131589.tests.UserStory12SelenideTest","testAcessoGestaoAmigos"
+"","25515","testConsultarPlanosSubscricaoPlusEGruppo()","","2026-12-04","passed","2026-12-04","","suite131589.tests.UserStory16SelenideTest","suite131589.tests.UserStory16SelenideTest","testConsultarPlanosSubscricaoPlusEGruppo"
+"","34894","testConsultarHistoricoPartidas()","","2026-12-04","passed","2026-12-04","","suite131589.tests.UserStory3SelenideTest","suite131589.tests.UserStory3SelenideTest","testConsultarHistoricoPartidas"
