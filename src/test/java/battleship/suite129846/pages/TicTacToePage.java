@@ -4,6 +4,7 @@ import com.codeborne.selenide.SelenideElement;
 import org.openqa.selenium.support.FindBy;
 
 import static com.codeborne.selenide.Condition.visible;
+import static com.codeborne.selenide.Selenide.sleep;
 
 /**
  * Page Object Class para a página do Jogo da Velha (Tic Tac Toe).
@@ -18,6 +19,7 @@ public class TicTacToePage {
      */
     public String getSelectedGameHeading() {
         gameHeading.shouldBe(visible).scrollIntoView("{behavior: 'smooth', block: 'center'}");
+        sleep(2000);
         return gameHeading.getText();
     }
 }

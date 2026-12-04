@@ -8,6 +8,7 @@ import static com.codeborne.selenide.Condition.disappear;
 import static com.codeborne.selenide.Condition.enabled;
 import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selenide.page;
+import static com.codeborne.selenide.Selenide.sleep;
 
 // page_url = https://papergames.io/pt-br/
 /**
@@ -40,6 +41,7 @@ public class PapergamesHomePage {
                     .shouldBe(enabled)
                     .click();
             cookieOverlay.should(disappear);
+            sleep(1000);
         } catch (AssertionError ignored) {
             // O diálogo de cookies não foi apresentado nesta sessão
         }
@@ -56,6 +58,7 @@ public class PapergamesHomePage {
             acceptCookiesIfPresent();
             battleshipGameCard.shouldBe(visible).click();
         }
+        sleep(1500);
         return page(BattleshipPage.class);
     }
 
@@ -64,6 +67,7 @@ public class PapergamesHomePage {
      */
     public TicTacToePage selectTicTacToeGame() {
         ticTacToeGameCard.shouldBe(visible).click();
+        sleep(1500);
         return page(TicTacToePage.class);
     }
 }

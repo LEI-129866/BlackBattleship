@@ -6,6 +6,8 @@ import org.openqa.selenium.support.FindBy;
 
 import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selenide.page;
+import static com.codeborne.selenide.Selenide.sleep;
+import com.codeborne.selenide.ClickOptions;
 
 /**
  * Page Object Class para a página do jogo Batalha Naval no Papergames.
@@ -38,6 +40,7 @@ public class BattleshipPage {
      */
     public String getBattleshipRulesTitle() {
         rulesHeading.shouldBe(visible).scrollIntoView("{behavior: 'smooth', block: 'center'}");
+        sleep(2000);
         return rulesHeading.getText();
     }
 
@@ -46,6 +49,7 @@ public class BattleshipPage {
      */
     public void startGameAgainstRobot(String nickname) {
         playAgainstRobotButton.shouldBe(visible).click();
+        sleep(1200);
         enterNicknameIfPrompted(nickname);
     }
 
@@ -54,6 +58,7 @@ public class BattleshipPage {
      */
     public String getPlayerShipsHeaderText() {
         playerShipsHeader.shouldBe(visible).scrollIntoView("{behavior: 'smooth', block: 'center'}");
+        sleep(2000);
         return playerShipsHeader.getText();
     }
 
@@ -61,6 +66,8 @@ public class BattleshipPage {
      * Obtém o texto da opção de partida online contra jogador aleatório.
      */
     public String getRandomPlayerOptionText() {
+
+        sleep(1200);
         return randomPlayerOption.shouldBe(visible).getText();
     }
 
@@ -68,8 +75,16 @@ public class BattleshipPage {
      * Inicia a procura por uma partida online contra adversário aleatório.
      */
     public void startOnlineMatchAgainstRandomPlayer(String nickname) {
-        randomPlayerOption.shouldBe(visible).click();
+        randomPlayerOption.shouldBe(visible)
+                .scrollIntoView("{behavior: 'smooth', block: 'center'}");
+        sleep(1200);
+        try {
+            randomPlayerOption.click();
+        } catch (AssertionError e) {
+            randomPlayerOption.click(ClickOptions.usingJavaScript());
+        }
         enterNicknameIfPrompted(nickname);
+        sleep(2000);
     }
 
     /**
@@ -77,6 +92,7 @@ public class BattleshipPage {
      */
     public PapergamesHomePage returnToHomeCatalog() {
         homeLink.shouldBe(visible).click();
+        sleep(1500);
         return page(PapergamesHomePage.class);
     }
 
@@ -86,11 +102,14 @@ public class BattleshipPage {
     private void enterNicknameIfPrompted(String nickname) {
         try {
             nicknameInput.shouldBe(visible, Duration.ofSeconds(3)).setValue(nickname);
+            sleep(1000);
             if (confirmNicknameButton.is(visible)) {
                 confirmNicknameButton.click();
             } else {
                 nicknameInput.pressEnter();
+
             }
+            sleep(1500);
         } catch (AssertionError ignored) {
             // O perfil de visitante já está ativo na sessão
         }
